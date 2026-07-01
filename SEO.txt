@@ -1,0 +1,9 @@
+SEO- Search Engine Optimization
+MIT? ASKI? Languages UTF8
+favicon.io fro favicon creation
+Web crawler
+good description
+no indexf for not indexing page on the Web
+no follow for not making the page open through the follow up links (code mentioned in day 2 of html)
+AIO- Artificial Intelligence Optimization
+markdown SEO-HTML AI-TEXT markdown is the middle way
